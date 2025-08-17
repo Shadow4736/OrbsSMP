@@ -1,0 +1,22 @@
+# OrbsSMP configuration
+starting-energy: 5
+max-energy: 10
+ban-hours: 48
+passive-tick-interval: 100   # 5s
+
+# Cooldowns (seconds)
+cooldowns:
+  orb-use: 20
+  trade: 86400    # 24 hours
+
+# Repair settings
+repair:
+  item: NETHER_STAR        # which Material acts as an Orb Shard
+  energy-restore: 1
+  consume: true
+
+# Trader settings
+trader:
+  item: ENDER_EYE          # which Material acts as an Orb Core
+  consume: true
+  reroll-different: true   # avoid giving same orb type if possible

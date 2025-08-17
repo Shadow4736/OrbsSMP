@@ -1,0 +1,13 @@
+name: OrbsSMP
+main: com.orbssmp.OrbsSMP
+version: 0.2.0
+api-version: '1.21'
+author: You
+commands:
+  orb:
+    description: Orbs main command
+    usage: /orb [info|use|repair|trade|admin]
+    permission: orbssmp.command.orb
+permissions:
+  orbssmp.command.orb: { default: true }
+  orbssmp.admin: { default: op }
